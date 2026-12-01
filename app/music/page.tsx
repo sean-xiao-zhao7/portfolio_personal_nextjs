@@ -12,7 +12,7 @@ export default async function MusicPage() {
         <>
             <PageMainHeader>Music</PageMainHeader>
             <PageBody>
-                <div className="flex flex-col flex-wrap gap-10 place-content-center">
+                <div className="flex flex-col flex-wrap gap-8 place-content-center">
                     <SingleTrackYouTube
                         src="https://www.youtube.com/embed/6YZlFdTIdzM"
                         title="「Clock Strikes」"
