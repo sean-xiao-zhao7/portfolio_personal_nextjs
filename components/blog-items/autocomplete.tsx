@@ -1,22 +1,11 @@
 'use client';
 
 import { useEffect, useId, useRef, useState } from 'react';
+import { AutoCompleteItem, AutoCompleteItemProps } from '@/types/types';
 
-export type CommandItem = {
-    id: string;
-    label: string;
-    category: 'Airport' | 'Card Benefit' | 'Action';
-    subtitle?: string;
-}
-
-type CommandPaletteProps = {
-    fetchResults: (query: string, signal: AbortSignal) => Promise<CommandItem[]>;
-    onSelect: (item: CommandItem) => void;
-}
-
-export function CommandPalette({ fetchResults, onSelect }: CommandPaletteProps) {
+export function AutoCompleteWidget({ fetchResults, onSelect }: AutoCompleteItemProps) {
     const [query, setQuery] = useState('');
-    const [items, setItems] = useState<CommandItem[]>([]);
+    const [items, setItems] = useState<AutoCompleteItem[]>([]);
     const [activeIndex, setActiveIndex] = useState(-1);
     const [isOpen, setIsOpen] = useState(false);
     const [isLoading, setIsLoading] = useState(false);
