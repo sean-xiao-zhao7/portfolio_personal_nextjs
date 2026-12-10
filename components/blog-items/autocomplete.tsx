@@ -95,8 +95,8 @@ export function CommandPalette({ fetchResults, onSelect }: CommandPaletteProps) 
 
     return (
         <div className="relative w-full max-w-lg">
-            <label htmlFor={`${listboxId}-input`} className="block text-sm font-medium text-zinc-200 mb-1.5">
-                Search destinations or actions
+            <label htmlFor={`${listboxId}-input`} className="mb-4 block">
+                Search destinations:
             </label>
 
             <input
@@ -113,11 +113,11 @@ export function CommandPalette({ fetchResults, onSelect }: CommandPaletteProps) 
                 onFocus={() => items.length > 0 && setIsOpen(true)}
                 onKeyDown={handleKeyDown}
                 placeholder="Type an airport, lounge, or card benefit..."
-                className="w-full min-h-11 px-3.5 rounded-xl bg-zinc-900 text-zinc-100 placeholder:text-zinc-400 border border-zinc-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-400"
+                className="w-full p-3 bg-zinc-900 placeholder:text-zinc-200 text-zinc-200 border border-zinc-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-300"
             />
 
             {isLoading && (
-                <p role="status" className="mt-1.5 text-xs text-zinc-400">
+                <p role="status" className="mt-2 p-3 text-zinc-200 bg-zinc-900 border border-zinc-600 shadow-xl">
                     Searching...
                 </p>
             )}
@@ -126,14 +126,14 @@ export function CommandPalette({ fetchResults, onSelect }: CommandPaletteProps) 
                 <ul
                     id={listboxId}
                     role="listbox"
-                    className="mt-2 max-h-72 overflow-y-auto rounded-xl bg-zinc-900 border border-zinc-600 divide-y divide-zinc-800 shadow-xl"
+                    className="mt-2 p-3 text-zinc-200 bg-zinc-900 border border-zinc-600 shadow-xl"
                 >
                     {error ? (
-                        <li className="p-3.5 text-sm text-rose-400" role="alert">
+                        <li role="alert">
                             {error}
                         </li>
                     ) : items.length === 0 ? (
-                        <li className="p-3.5 text-sm text-zinc-400">
+                        <li>
                             No matching results for &ldquo;{query}&rdquo;
                         </li>
                     ) : (
