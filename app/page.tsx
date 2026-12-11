@@ -16,7 +16,7 @@ export default function Home() {
     return (
         <>
             <PageMainHeader>Cyan JPX Portfolio</PageMainHeader>
-            <PageBody>
+            <PageBody padding="p-4 sm:p-0">
                 <p>Welcome to portfolio home page of CyanJPX.
                     Please use the menu on the left to visit the different sections.</p>
                 <ContentDivider />
