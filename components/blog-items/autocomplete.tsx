@@ -84,7 +84,7 @@ export function AutoCompleteWidget({ fetchResults, onSelect }: AutoCompleteItemP
 
     return (
         <div className="relative w-full max-w-lg">
-            <label htmlFor={`${listboxId}-input`} className="mb-4 block">
+            <label htmlFor={`${listboxId}-input`} className="mb-2 block">
                 Search destinations:
             </label>
 
