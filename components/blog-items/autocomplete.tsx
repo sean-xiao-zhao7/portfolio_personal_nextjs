@@ -83,7 +83,7 @@ export function AutoCompleteWidget({ fetchResults, onSelect }: AutoCompleteItemP
         isOpen && activeIndex >= 0 ? `${listboxId}-option-${items[activeIndex].id}` : undefined;
 
     return (
-        <div className="relative w-full max-w-lg">
+        <div className="relative w-full max-w-lg relative">
             <label htmlFor={`${listboxId}-input`} className="mb-2 block">
                 Search destinations:
             </label>
@@ -106,7 +106,7 @@ export function AutoCompleteWidget({ fetchResults, onSelect }: AutoCompleteItemP
             />
 
             {isLoading && (
-                <p role="status" className="mt-2 p-3 text-zinc-200 bg-zinc-900 border border-zinc-600 shadow-xl">
+                <p role="status" className="absolute mt-2 p-3 text-zinc-200 bg-zinc-900 border border-zinc-600 shadow-xl">
                     Searching...
                 </p>
             )}
@@ -115,7 +115,7 @@ export function AutoCompleteWidget({ fetchResults, onSelect }: AutoCompleteItemP
                 <ul
                     id={listboxId}
                     role="listbox"
-                    className="mt-2 p-3 text-zinc-200 bg-zinc-900 border border-zinc-600 shadow-xl"
+                    className="absolute mt-2 p-3 text-zinc-200 bg-zinc-900 border border-zinc-600 shadow-xl"
                 >
                     {error ? (
                         <li role="alert">
