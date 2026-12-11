@@ -17,44 +17,50 @@ export default function Home() {
         <>
             <PageMainHeader>Cyan JPX Portfolio</PageMainHeader>
             <PageBody>
-                <p>Welcome to portfolio home page of CyanJPX.</p>
-                <p>Use the menu to visit the different sections.</p>
+                <p>Welcome to portfolio home page of CyanJPX.
+                    Please use the menu on the left to visit the different sections.</p>
                 <ContentDivider />
-                <Container margin="md:mb-4">
-                    <CursiveText fontSize={"text-5xl"}>About me</CursiveText>
-                </Container>
-                <p>
-                    I am a full stack software engineer who uses React, TypeScript and other tools,
-                </p>
-                <p>
-                    in combination with A.I. agentic work style. I build
-                    responsive and user-friendly web and mobile apps!
-                </p>
-                <ContentDivider />
-                <Container margin="md:mb-4">
-                    <CursiveText fontSize={"text-5xl"}>Nijijourney</CursiveText>
-                </Container>
-                <p>I am practicing prompting using Nijijourney.</p>
-                <p>
-                    My goal is to make images I would have made using
-                    traditional tools.
-                </p>
-                <ContentDivider />
-                <Container margin="md:mb-4">
-                    <CursiveText fontSize={"text-5xl"}>Music</CursiveText>
-                </Container>
-                <p>J-Pop from modern to Showa.</p>
-                <p>Various genre, with international influences.</p>
-                <ContentDivider />
-                <Container margin="md:mb-4">
-                    <CursiveText fontSize={"text-5xl"}>Photography</CursiveText>
-                </Container>
-                <p>DSLR photos of super and hyper cars.</p>
-                <ContentDivider />
-                <Container margin="md:mb-4">
-                    <CursiveText fontSize={"text-5xl"}>Blog</CursiveText>
-                </Container>
-                <p>Currently under construction.</p>
+                <section className="block sm:grid sm:gap-2 sm:grid-cols-2">
+                    <aside>
+                        <Container margin="md:mb-4">
+                            <CursiveText fontSize={"text-5xl"}>About me</CursiveText>
+                        </Container>
+                        <p>
+                            I am a full stack software engineer who work with traditional coding workflows, as well as with A.I. agentic work style. I build
+                            responsive and user-friendly web and mobile apps!
+                        </p>
+                        <p>Some tools I often use:</p>
+                        <ul className="flex flex-col gap-2 py-2">
+                            <li>React</li>
+                            <li>TypeScript</li>
+                            <li>JavaScript</li>
+                            <li>Python</li>
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                        </ul>
+                    </aside>
+                    <div>
+                        <Container margin="md:mb-4">
+                            <CursiveText fontSize={"text-5xl"}>Nijijourney</CursiveText>
+                        </Container>
+                        <p>I am practicing prompting using Nijijourney.</p>
+                        <ContentDivider />
+                        <Container margin="md:mb-4">
+                            <CursiveText fontSize={"text-5xl"}>Music</CursiveText>
+                        </Container>
+                        <p>J-Pop from modern to Showa.</p>
+                        <ContentDivider />
+                        <Container margin="md:mb-4">
+                            <CursiveText fontSize={"text-5xl"}>Photography</CursiveText>
+                        </Container>
+                        <p>DSLR photos of super and hyper cars.</p>
+                        <ContentDivider />
+                        <Container margin="md:mb-4">
+                            <CursiveText fontSize={"text-5xl"}>Blog</CursiveText>
+                        </Container>
+                        <p>Some small projects.</p>
+                    </div>
+                </section>
             </PageBody>
         </>
     );
