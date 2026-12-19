@@ -7,5 +7,5 @@ export default function CursiveText({
     fontSize?: string;
     children: ReactNode;
 }) {
-    return <span className={`font-header ${fontSize}`}>{children}</span>;
+    return <span className={`font-header ${fontSize} text-shadow-sm`}>{children}</span>;
 }

@@ -3,7 +3,9 @@ import PageBody from "@/components/layouts/containers/page-body";
 import PageMainHeader from "@/components/layouts/headers/page-main-header";
 import CursiveText from "@/components/text/cursive-text";
 import ContentDivider from "@/components/widgets/content-divider";
-
+import { Atom, Braces, Coffee, CodeXml, FileCode2, Palette, Terminal } from "lucide-react";
+import { FaAws, FaDocker, FaGoogle, FaLinux } from "react-icons/fa6";
+import { SiNextdotjs, SiVuedotjs } from "react-icons/si";
 
 /**
  * Home page component for the Cyan JPX Portfolio application.
@@ -17,7 +19,7 @@ export default function Home() {
         <>
             <PageMainHeader>Cyan JPX Portfolio</PageMainHeader>
             <PageBody padding="p-4 sm:p-0">
-                <p>Welcome to portfolio home page of CyanJPX.
+                <p>Welcome to portfolio home page of CyanJPX. <br />
                     Please use the menu on the left to visit the different sections.</p>
                 <ContentDivider />
                 <section className="block sm:grid sm:gap-2 sm:grid-cols-2">
@@ -29,14 +31,30 @@ export default function Home() {
                             I am a full stack software engineer who work with traditional coding workflows, as well as with A.I. agentic work style. I build
                             responsive and user-friendly web and mobile apps!
                         </p>
+                        <br />
                         <p>Some tools I often use:</p>
                         <ul className="flex flex-col gap-2 py-2">
-                            <li>React</li>
-                            <li>TypeScript</li>
-                            <li>JavaScript</li>
-                            <li>Python</li>
-                            <li>HTML5</li>
-                            <li>CSS3</li>
+                            <li className="flex items-center gap-2">
+                                <Atom className="size-5 shrink-0" aria-hidden="true" />
+                                React.js | <SiNextdotjs className="size-5 shrink-0" aria-hidden="true" /> Next.js | <SiVuedotjs className="size-5 shrink-0" aria-hidden="true" /> Vue.js
+                            </li>
+                            <li className="flex items-center gap-2">
+                                <CodeXml className="size-5 shrink-0" aria-hidden="true" />
+                                JavaScript | <Braces className="size-5 shrink-0" aria-hidden="true" /> TypeScript
+                            </li>
+                            <li className="flex items-center gap-2">
+                                <Terminal className="size-5 shrink-0" aria-hidden="true" />
+                                Python | <Coffee className="size-5 shrink-0" aria-hidden="true" /> Java
+                            </li>
+                            <li className="flex items-center gap-2">
+                                <FileCode2 className="size-5 shrink-0" aria-hidden="true" />
+                                HTML5 | <Palette className="size-5 shrink-0" aria-hidden="true" />
+                                CSS3 | <FaGoogle className="size-5 shrink-0" aria-hidden="true" /> Material Design
+                            </li>
+                            <li className="flex items-center gap-2">
+                                <FaLinux className="size-5 shrink-0" aria-hidden="true" />
+                                Linux | <FaDocker className="size-5 shrink-0" aria-hidden="true" /> Docker | <FaAws className="size-5 shrink-0" aria-hidden="true" /> AWS
+                            </li>
                         </ul>
                     </aside>
                     <div>
