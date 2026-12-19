@@ -15,7 +15,7 @@ export default function ContentDivider({
     return (
         <>
             <hr
-                className={`${mt} ${mb} ${mdmt} ${mdmb} text-lime-700 light:text-stone-200`}
+                className={`${mt} ${mb} ${mdmt} ${mdmb} text-lime-700 light:text-lime-300`}
             />
         </>
     );
