@@ -18,42 +18,41 @@ export default function Home() {
     return (
         <>
             <PageMainHeader>Cyan JPX Portfolio</PageMainHeader>
-            <PageBody padding="p-4 sm:p-0">
-                <p>Welcome to portfolio home page of CyanJPX. <br />
-                    Please use the menu on the left to visit the different sections.</p>
+            <PageBody>
+                <p>Welcome to portfolio home page of CyanJPX.</p>
+                <p className="pt-2 sm:pt-0">Feel free to use the menu to visit the different sections.</p>
                 <ContentDivider />
                 <section className="block sm:grid sm:gap-2 sm:grid-cols-2">
                     <aside>
                         <Container margin="md:mb-4">
                             <CursiveText fontSize={"text-5xl"}>About me</CursiveText>
                         </Container>
-                        <p>
+                        <p className="mt-2 mb-4 sm:mt-0">
                             I am a full stack software engineer who work with traditional coding workflows, as well as with A.I. agentic work style. I build
                             responsive and user-friendly web and mobile apps!
                         </p>
-                        <br />
-                        <p>Some tools I often use:</p>
-                        <ul className="flex flex-col gap-2 py-2">
+                        <p>My tech toolbox:</p>
+                        <ul className="flex flex-col gap-2 py-4">
                             <li className="flex items-center gap-2">
                                 <Atom className="size-5 shrink-0" aria-hidden="true" />
-                                React.js | <SiNextdotjs className="size-5 shrink-0" aria-hidden="true" /> Next.js | <SiVuedotjs className="size-5 shrink-0" aria-hidden="true" /> Vue.js
+                                React.js <span className="text-lime-400">|</span> <SiNextdotjs className="size-5 shrink-0" aria-hidden="true" /> Next.js <span className="text-lime-300">|</span> <SiVuedotjs className="size-5 shrink-0" aria-hidden="true" /> Vue.js
                             </li>
                             <li className="flex items-center gap-2">
                                 <CodeXml className="size-5 shrink-0" aria-hidden="true" />
-                                JavaScript | <Braces className="size-5 shrink-0" aria-hidden="true" /> TypeScript
+                                JavaScript <span className="text-lime-400">|</span> <Braces className="size-5 shrink-0" aria-hidden="true" /> TypeScript
                             </li>
                             <li className="flex items-center gap-2">
                                 <Terminal className="size-5 shrink-0" aria-hidden="true" />
-                                Python | <Coffee className="size-5 shrink-0" aria-hidden="true" /> Java
+                                Python <span className="text-lime-400">|</span> <Coffee className="size-5 shrink-0" aria-hidden="true" /> Java
                             </li>
                             <li className="flex items-center gap-2">
                                 <FileCode2 className="size-5 shrink-0" aria-hidden="true" />
-                                HTML5 | <Palette className="size-5 shrink-0" aria-hidden="true" />
-                                CSS3 | <FaGoogle className="size-5 shrink-0" aria-hidden="true" /> Material Design
+                                HTML5 <span className="text-lime-400">|</span> <Palette className="size-5 shrink-0" aria-hidden="true" />
+                                CSS3 <span className="text-lime-400">|</span> <FaGoogle className="size-5 shrink-0" aria-hidden="true" /> Material Design
                             </li>
                             <li className="flex items-center gap-2">
                                 <FaLinux className="size-5 shrink-0" aria-hidden="true" />
-                                Linux | <FaDocker className="size-5 shrink-0" aria-hidden="true" /> Docker | <FaAws className="size-5 shrink-0" aria-hidden="true" /> AWS
+                                Linux <span className="text-lime-400">|</span> <FaDocker className="size-5 shrink-0" aria-hidden="true" /> Docker <span className="text-lime-300">|</span> <FaAws className="size-5 shrink-0" aria-hidden="true" /> AWS
                             </li>
                         </ul>
                     </aside>
