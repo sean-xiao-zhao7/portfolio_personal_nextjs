@@ -37,7 +37,7 @@ export default function MainMenu({
     };
 
     return (
-        <>
+        <nav>
             <ul className="fixed hidden md:grid grid-rows-auto w-60 h-full bg-stone-950 light:bg-stone-100 light:border-r light:border-stone-200">
                 <MainMenuItem
                     href="/"
@@ -195,7 +195,7 @@ export default function MainMenu({
                 />
             </ul>
             <div
-                className="flex md:hidden w-full px-2 py-6 fixed z-0 bg-stone-950 light:bg-stone-100"
+                className="flex md:hidden fixed w-full px-2 py-6 z-0 bg-stone-950 light:bg-stone-100"
                 onClick={toggleMobileMenuHandler}
             >
                 <MenuIcon
@@ -204,6 +204,6 @@ export default function MainMenu({
                     size={40}
                 />
             </div>
-        </>
+        </nav>
     );
 }

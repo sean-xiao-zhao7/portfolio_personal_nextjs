@@ -18,10 +18,10 @@ const fontHeader = Birthstone({
 
 /**
  * Root layout that allows switching between dark/light mode.
- * This is a client component, whereas layout.tsx is a server component that exports metadata.
  */
 export default function ColorModeLayout({ children }: { children: ReactNode }) {
     const [colorMode, setColorMode] = useState("light");
+
 
     return (
         <html lang="en" className={colorMode}>
