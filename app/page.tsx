@@ -5,7 +5,7 @@ import CursiveText from "@/components/text/cursive-text";
 import ContentDivider from "@/components/widgets/content-divider";
 import { Atom, Braces, Coffee, CodeXml, FileCode2, Palette, Terminal } from "lucide-react";
 import { FaAws, FaDocker, FaGoogle, FaLinux } from "react-icons/fa6";
-import { SiNextdotjs, SiVuedotjs } from "react-icons/si";
+import { SiAnthropic, SiGithubcopilot, SiGooglegemini, SiNextdotjs, SiVuedotjs } from "react-icons/si";
 
 /**
  * Home page component for the Cyan JPX Portfolio application.
@@ -53,6 +53,9 @@ export default function Home() {
                             <li className="flex items-center gap-2">
                                 <FaLinux className="size-5 shrink-0" aria-hidden="true" />
                                 Linux <span className="text-lime-400">|</span> <FaDocker className="size-5 shrink-0" aria-hidden="true" /> Docker <span className="text-lime-300">|</span> <FaAws className="size-5 shrink-0" aria-hidden="true" /> AWS
+                            </li>
+                            <li className="flex items-center gap-2">
+                                <SiGithubcopilot className="size-5 shrink-0" aria-hidden="true" /> Copilot <span className="text-lime-400">|</span> <SiAnthropic className="size-5 shrink-0" aria-hidden="true" /> Claude <span className="text-lime-400">|</span> <SiGooglegemini className="size-5 shrink-0" aria-hidden="true" /> Gemini
                             </li>
                         </ul>
                     </aside>
