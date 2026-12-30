@@ -195,13 +195,13 @@ export default function MainMenu({
                 />
             </ul>
             <div
-                className="flex md:hidden p-2 fixed z-0"
+                className="flex md:hidden w-full px-2 py-6 fixed z-0 bg-stone-950 light:bg-stone-100"
                 onClick={toggleMobileMenuHandler}
             >
                 <MenuIcon
                     fill={iconFillColor}
                     color={iconOutlineColor}
-                    size={30}
+                    size={40}
                 />
             </div>
         </>
