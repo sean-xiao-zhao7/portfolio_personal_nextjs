@@ -24,7 +24,7 @@ export default function Home() {
                 <ContentDivider />
                 <section className="block sm:grid sm:gap-2 sm:grid-cols-2">
                     <aside>
-                        <Container margin="md:mb-4">
+                        <Container margin="mb-4">
                             <CursiveText fontSize={"text-5xl"}>About me</CursiveText>
                         </Container>
                         <p className="mt-2 mb-4 sm:mt-0">
@@ -60,22 +60,22 @@ export default function Home() {
                         </ul>
                     </aside>
                     <div>
-                        <Container margin="md:mb-4">
+                        <Container margin="mb-4">
                             <CursiveText fontSize={"text-5xl"}>Nijijourney</CursiveText>
                         </Container>
                         <p>I am practicing prompting using Nijijourney.</p>
                         <ContentDivider />
-                        <Container margin="md:mb-4">
+                        <Container margin="mb-4">
                             <CursiveText fontSize={"text-5xl"}>Music</CursiveText>
                         </Container>
                         <p>J-Pop from modern to Showa.</p>
                         <ContentDivider />
-                        <Container margin="md:mb-4">
+                        <Container margin="mb-4">
                             <CursiveText fontSize={"text-5xl"}>Photography</CursiveText>
                         </Container>
                         <p>DSLR photos of super and hyper cars.</p>
                         <ContentDivider />
-                        <Container margin="md:mb-4">
+                        <Container margin="mb-6 md:mb-4">
                             <CursiveText fontSize={"text-5xl"}>Blog</CursiveText>
                         </Container>
                         <p>Some small projects.</p>
