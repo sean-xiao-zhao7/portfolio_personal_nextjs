@@ -195,7 +195,7 @@ export default function MainMenu({
                 />
             </ul>
             <div
-                className="flex md:hidden fixed px-2 py-6 z-0 bg-stone-950 light:bg-stone-100"
+                className="flex md:hidden fixed px-2 py-6 z-0 bg-stone-800 light:bg-stone-50"
                 onClick={toggleMobileMenuHandler}
             >
                 <MenuIcon
@@ -203,9 +203,6 @@ export default function MainMenu({
                     color={iconOutlineColor}
                     size={40}
                 />
-                <motion.div initial={{ opacity: 0 }}>
-                    
-                </motion.div>
             </div>
         </nav>
     );
