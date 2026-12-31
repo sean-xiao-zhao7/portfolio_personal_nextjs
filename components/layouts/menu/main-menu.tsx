@@ -105,9 +105,12 @@ export default function MainMenu({
                     on={currentColorMode === "dark"}
                 />
             </ul>
-            <ul
-                className={`mobile-menu ${isMobile ? "flex" : "hidden"
-                    } fixed z-10 min-h-screen pb-10 flex flex-col items-center bg-stone-950 light:bg-stone-100 light:border-r light:border-stone-200`}
+            {/* ${isMobile ? "flex" : "hidden"}  */}
+            <motion.ul
+                className={`mobile-menu fixed z-10 min-h-screen pb-10 flex flex-col items-center bg-stone-950 light:bg-stone-100 light:border-r light:border-stone-200`}
+                initial={{ x: -200 }}
+                animate={{ x: 0, }}
+                transition={{ type: "inertia", }}
             >
                 <div className="pt-4" onClick={toggleMobileMenuHandler}>
                     <MenuIcon
@@ -193,7 +196,7 @@ export default function MainMenu({
                     modeSwitchHandler={modeSwitcherHandler}
                     on={currentColorMode === "dark"}
                 />
-            </ul>
+            </motion.ul>
             <div
                 className="flex md:hidden fixed px-2 py-5 z-0 bg-stone-800 light:bg-stone-50 light:border-b light:border-stone-100"
                 onClick={toggleMobileMenuHandler}
