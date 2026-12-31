@@ -195,7 +195,7 @@ export default function MainMenu({
                 />
             </ul>
             <div
-                className="flex md:hidden fixed px-2 py-6 z-0 bg-stone-800 light:bg-stone-50"
+                className="flex md:hidden fixed px-2 py-5 z-0 bg-stone-800 light:bg-stone-50 light:border-b light:border-stone-100"
                 onClick={toggleMobileMenuHandler}
             >
                 <MenuIcon
