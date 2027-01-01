@@ -9,5 +9,5 @@ export default function Container({
     padding?: string;
     children: JSX.Element | JSX.Element[];
 }) {
-    return <div className={`${margin ?? ""} ${padding ?? ""}`}>{children}</div>;
+    return <div className={`${margin ?? "mb-4"} ${padding ?? ""}`}>{children}</div>;
 }
