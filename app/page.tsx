@@ -27,8 +27,8 @@ export default function Home() {
                 <Paragraph>Feel free to use the menu to visit the different sections.</Paragraph>
                 <ContentDivider />
                 <section className="block sm:grid sm:gap-2 sm:grid-cols-2">
-                    <aside>
-                        <ColumnFadeInContainer>
+                    <ColumnFadeInContainer>
+                        <aside>
                             <CursiveHeader text="About me" />
                             <Paragraph>
                                 I am a full stack software engineer who work with traditional coding workflows, as well as with A.I. agentic work style.</Paragraph>
@@ -62,8 +62,9 @@ export default function Home() {
                                     <SiGithubcopilot className="size-5 shrink-0" aria-hidden="true" /> Copilot <span className="text-lime-400">|</span> <SiAnthropic className="size-5 shrink-0" aria-hidden="true" /> Claude <span className="text-lime-400">|</span> <SiGooglegemini className="size-5 shrink-0" aria-hidden="true" /> Gemini
                                 </li>
                             </ul>
-                        </ColumnFadeInContainer>
-                    </aside>
+                            <ContentDivider />
+                        </aside>
+                    </ColumnFadeInContainer>
                     <div>
                         <ColumnFadeInContainer>
                             <CursiveHeader text="Nijijourney" />
@@ -86,7 +87,7 @@ export default function Home() {
                         </ColumnFadeInContainer>
                     </div>
                 </section>
-            </PageBody>
+            </PageBody >
         </>
     );
 }
