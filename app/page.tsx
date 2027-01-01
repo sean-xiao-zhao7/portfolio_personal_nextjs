@@ -1,3 +1,5 @@
+import type { ReactNode } from "react";
+
 // layout components
 import ColumnFadeInContainer from "@/components/layouts/containers/column-fadein-container";
 import ContentDivider from "@/components/widgets/content-divider";
@@ -10,6 +12,20 @@ import Paragraph from "@/components/layouts/containers/paragraph";
 import { Atom, Braces, Coffee, CodeXml, FileCode2, Palette, Terminal } from "lucide-react";
 import { FaAws, FaDocker, FaGoogle, FaLinux } from "react-icons/fa6";
 import { SiAnthropic, SiGithubcopilot, SiGooglegemini, SiNextdotjs, SiVuedotjs } from "react-icons/si";
+
+/**
+ * Renders a responsive two-column page body section.
+ *
+ * @param children - The content to render inside the section.
+ * @returns JSX element representing the home body section.
+ */
+function PageBodySectionTwoCols({ children }: { children: ReactNode }) {
+    return (
+        <section className="block sm:grid sm:gap-2 sm:grid-cols-2">
+            {children}
+        </section>
+    );
+}
 
 /**
  * Home page component for the Cyan JPX Portfolio application.
@@ -26,43 +42,42 @@ export default function Home() {
                 <Paragraph>Welcome to portfolio home page of CyanJPX.</Paragraph>
                 <Paragraph>Feel free to use the menu to visit the different sections.</Paragraph>
                 <ContentDivider />
-                <section className="block sm:grid sm:gap-2 sm:grid-cols-2">
+                <PageBodySectionTwoCols>
                     <ColumnFadeInContainer>
                         <aside>
                             <CursiveHeader text="About me" />
                             <Paragraph>
-                                I am a full stack software engineer who work with traditional coding workflows, as well as with A.I. agentic work style.</Paragraph>
-                            <Paragraph>I build
-                                responsive and user-friendly web and mobile apps!
+                                I am a full stack software engineer who work with traditional coding workflows, as well as with A.I. agentic work style.
                             </Paragraph>
+                            <Paragraph>I build responsive and user-friendly web and mobile apps!</Paragraph>
                             <Paragraph>My tech toolbox:</Paragraph>
-                            <ul className="flex flex-col gap-2 py-4">
+                            <ul className="flex flex-col gap-2 py-4 flex-wrap">
                                 <li className="flex items-center gap-2">
-                                    <Atom className="size-5 shrink-0" aria-hidden="true" />
-                                    React.js <span className="text-lime-400">|</span> <SiNextdotjs className="size-5 shrink-0" aria-hidden="true" /> Next.js <span className="text-lime-300">|</span> <SiVuedotjs className="size-5 shrink-0" aria-hidden="true" /> Vue.js
+                                    <Atom className="size-5" aria-hidden="true" />
+                                    React.js <span className="text-lime-400">|</span> <SiNextdotjs className="size-5" aria-hidden="true" /> Next.js <span className="text-lime-300">|</span> <SiVuedotjs className="size-5" aria-hidden="true" /> Vue.js
                                 </li>
                                 <li className="flex items-center gap-2">
-                                    <CodeXml className="size-5 shrink-0" aria-hidden="true" />
-                                    JavaScript <span className="text-lime-400">|</span> <Braces className="size-5 shrink-0" aria-hidden="true" /> TypeScript
+                                    <CodeXml className="size-5" aria-hidden="true" />
+                                    JavaScript <span className="text-lime-400">|</span> <Braces className="size-5" aria-hidden="true" /> TypeScript
                                 </li>
                                 <li className="flex items-center gap-2">
-                                    <Terminal className="size-5 shrink-0" aria-hidden="true" />
-                                    Python <span className="text-lime-400">|</span> <Coffee className="size-5 shrink-0" aria-hidden="true" /> Java
+                                    <Terminal className="size-5" aria-hidden="true" />
+                                    Python <span className="text-lime-400">|</span> <Coffee className="size-5" aria-hidden="true" /> Java
                                 </li>
                                 <li className="flex items-center gap-2">
-                                    <FileCode2 className="size-5 shrink-0" aria-hidden="true" />
-                                    HTML5 <span className="text-lime-400">|</span> <Palette className="size-5 shrink-0" aria-hidden="true" />
-                                    CSS3 <span className="text-lime-400">|</span> <FaGoogle className="size-5 shrink-0" aria-hidden="true" /> Material Design
+                                    <FileCode2 className="size-5" aria-hidden="true" />
+                                    HTML5 <span className="text-lime-400">|</span> <Palette className="size-5" aria-hidden="true" />
+                                    CSS3 <span className="text-lime-400">|</span> <FaGoogle className="size-5" aria-hidden="true" /> Material Design
                                 </li>
                                 <li className="flex items-center gap-2">
-                                    <FaLinux className="size-5 shrink-0" aria-hidden="true" />
-                                    Linux <span className="text-lime-400">|</span> <FaDocker className="size-5 shrink-0" aria-hidden="true" /> Docker <span className="text-lime-300">|</span> <FaAws className="size-5 shrink-0" aria-hidden="true" /> AWS
+                                    <FaLinux className="size-5" aria-hidden="true" />
+                                    Linux <span className="text-lime-400">|</span> <FaDocker className="size-5" aria-hidden="true" /> Docker <span className="text-lime-300">|</span> <FaAws className="size-5" aria-hidden="true" /> AWS
                                 </li>
                                 <li className="flex items-center gap-2">
-                                    <SiGithubcopilot className="size-5 shrink-0" aria-hidden="true" /> Copilot <span className="text-lime-400">|</span> <SiAnthropic className="size-5 shrink-0" aria-hidden="true" /> Claude <span className="text-lime-400">|</span> <SiGooglegemini className="size-5 shrink-0" aria-hidden="true" /> Gemini
+                                    <SiGithubcopilot className="size-5" aria-hidden="true" /> Copilot <span className="text-lime-400">|</span> <SiAnthropic className="size-5" aria-hidden="true" /> Claude <span className="text-lime-400">|</span> <SiGooglegemini className="size-5" aria-hidden="true" /> Gemini
                                 </li>
                             </ul>
-                            <ContentDivider />
+                            <ContentDivider className="sm:hidden" />
                         </aside>
                     </ColumnFadeInContainer>
                     <div>
@@ -86,7 +101,7 @@ export default function Home() {
                             <Paragraph>Some small projects.</Paragraph>
                         </ColumnFadeInContainer>
                     </div>
-                </section>
+                </PageBodySectionTwoCols>
             </PageBody >
         </>
     );

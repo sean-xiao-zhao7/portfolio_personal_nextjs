@@ -1,5 +1,8 @@
+'use client';
+
 import { Dispatch, SetStateAction, useState } from "react";
-import { motion } from 'framer-motion'
+
+// icons
 import {
     Bot,
     Music,
@@ -10,8 +13,9 @@ import {
     MenuIcon,
 } from "lucide-react";
 
+// custom components
 import ModeSwitcher from "@/components/widgets/mode-switcher";
-import MainMenuItem from "./main-menu-item";
+import MainMenuItem from "@/components/layouts/menu/main-menu-item";
 
 /**
  * Left sidebar menu.
@@ -23,6 +27,7 @@ export default function MainMenu({
     setColorMode: Dispatch<SetStateAction<string>>;
     currentColorMode: string;
 }) {
+    // dark mode logic
     const iconOutlineColor =
         currentColorMode === "dark" ? "var(--green)" : "black";
     const iconFillColor =
@@ -30,11 +35,9 @@ export default function MainMenu({
     const modeSwitcherHandler = () => {
         setColorMode((prevState) => (prevState === "light" ? "dark" : "light"));
     };
-    const [isMobile, setIsMobile] = useState(false);
 
-    const toggleMobileMenuHandler = () => {
-        setIsMobile((prevVal) => !prevVal);
-    };
+    // mobile menu logic
+    const [showMobileMenu, setShowMobileMenu] = useState<boolean | null>(null);
 
     return (
         <nav>
@@ -105,14 +108,10 @@ export default function MainMenu({
                     on={currentColorMode === "dark"}
                 />
             </ul>
-            {/* ${isMobile ? "flex" : "hidden"}  */}
-            <motion.ul
-                className={`mobile-menu fixed z-10 min-h-screen pb-10 flex flex-col items-center bg-stone-950 light:bg-stone-100 light:border-r light:border-stone-200`}
-                initial={{ x: -200 }}
-                animate={{ x: 0, }}
-                transition={{ type: "inertia", }}
+            <ul
+                className={`mobile-menu ${showMobileMenu ? 'fixed' : 'hidden'} z-10 min-h-screen pb-10 flex flex-col items-center bg-stone-950 light:bg-stone-100 light:border-r light:border-stone-200`}
             >
-                <div className="pt-4" onClick={toggleMobileMenuHandler}>
+                <div className="pt-4">
                     <MenuIcon
                         fill={iconFillColor}
                         color={iconOutlineColor}
@@ -196,10 +195,10 @@ export default function MainMenu({
                     modeSwitchHandler={modeSwitcherHandler}
                     on={currentColorMode === "dark"}
                 />
-            </motion.ul>
+            </ul>
             <div
                 className="flex md:hidden fixed px-2 py-5 z-0 bg-stone-800 light:bg-stone-50 light:border-b light:border-stone-100"
-                onClick={toggleMobileMenuHandler}
+                onClick={() => setShowMobileMenu(true)}
             >
                 <MenuIcon
                     fill={iconFillColor}
