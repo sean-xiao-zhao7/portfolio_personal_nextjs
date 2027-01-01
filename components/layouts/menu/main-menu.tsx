@@ -1,6 +1,6 @@
 'use client';
 
-import { Dispatch, SetStateAction, useState } from "react";
+import { Dispatch, SetStateAction } from "react";
 
 // icons
 import {
@@ -21,11 +21,15 @@ import MainMenuItem from "@/components/layouts/menu/main-menu-item";
  * Left sidebar menu.
  */
 export default function MainMenu({
-    setColorMode,
     currentColorMode,
+    setColorMode,
+    showMobileMenu,
+    setShowMobileMenu,
 }: {
-    setColorMode: Dispatch<SetStateAction<string>>;
     currentColorMode: string;
+    setColorMode: Dispatch<SetStateAction<string>>;
+    showMobileMenu: boolean;
+    setShowMobileMenu: Dispatch<SetStateAction<boolean>>
 }) {
     // dark mode logic
     const iconOutlineColor =
@@ -35,9 +39,6 @@ export default function MainMenu({
     const modeSwitcherHandler = () => {
         setColorMode((prevState) => (prevState === "light" ? "dark" : "light"));
     };
-
-    // mobile menu logic
-    const [showMobileMenu, setShowMobileMenu] = useState<boolean | null>(null);
 
     return (
         <nav>
